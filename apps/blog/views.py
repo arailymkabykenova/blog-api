@@ -18,7 +18,6 @@ from apps.blog.constants import (
     CATEGORIES_CACHE_KEY,
     TAGS_CACHE_KEY,
 )
-from apps.blog.tasks import send_new_comment_email
 from apps.blog.models import Category, Comment, Post, StatusType, Tag
 from apps.blog.pagination import PostPagination
 from apps.blog.permissions import IsPostAuthorOrStaffForDelete
@@ -31,6 +30,7 @@ from apps.blog.serializer import (
     PostWriteSerializer,
     TagSerializer,
 )
+from apps.blog.tasks import send_new_comment_email
 from apps.blog.utils import make_unique_post_slug
 
 

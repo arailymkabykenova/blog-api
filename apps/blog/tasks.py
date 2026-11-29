@@ -1,6 +1,7 @@
 from celery import shared_task
 from django.core.mail import send_mail
-from apps.blog.models import Comment 
+
+from apps.blog.models import Comment
 
 NEW_COMMENT_SUBJECT='New comment on "{title}"'
 NEW_COMMENT_MESSAGE="{first_name} {last_name} wrote a comment:\n\n{body}"

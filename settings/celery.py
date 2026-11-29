@@ -1,4 +1,5 @@
 import os
+
 from celery import Celery
 
 from settings.conf import ENV_ID
