@@ -93,7 +93,7 @@ class PostWriteSerializer(PostBaseSerializer):
         fields=(
             "title",
             "body",
-            "vategory",
+            "category",
             "tags",
             "status"
         )
