@@ -4,30 +4,31 @@ from django.db.models import Count, Q, QuerySet
 from rest_framework.permissions import AllowAny, IsAuthenticatedOrReadOnly
 from rest_framework.request import Request as DRFRequest
 from rest_framework.response import Response as DRFResponse
+from rest_framework.status import HTTP_200_OK, HTTP_201_CREATED, HTTP_204_NO_CONTENT
 from rest_framework.viewsets import ViewSet
-from rest_framework.status import(
-    HTTP_200_OK,
-    HTTP_201_CREATED,
-    HTTP_204_NO_CONTENT)
 
-from apps.abstracts.decorators import find_queryset_object_by_query_pk,validate_serializer_data 
+from apps.abstracts.decorators import (
+    find_queryset_object_by_query_pk,
+    validate_serializer_data,
+)
 from apps.abstracts.mixin import CachedListMixin, DRFResponseMixin
 from apps.blog.constants import (
     CACHE_TIMEOUT_SECONDS,
+    CATEGORIES_CACHE_KEY,
     TAGS_CACHE_KEY,
-    CATEGORIES_CACHE_KEY
 )
 from apps.blog.models import Category, Post, StatusType, Tag
 from apps.blog.pagination import PostPagination
+from apps.blog.permissions import IsPostAuthorOrStaffForDelete
 from apps.blog.serializer import (
     CategorySerializer,
     PostDetailSerializer,
     PostListSerializer,
+    PostWriteSerializer,
     TagSerializer,
-    PostWriteSerializer
 )
-from apps.blog.permissions import IsPostAuthorOrStaffForDelete
 from apps.blog.utils import make_unique_post_slug
+
 
 class CategoryViewSet(CachedListMixin,ViewSet):
     """Categories only the list from the cache"""

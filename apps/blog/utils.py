@@ -2,6 +2,8 @@ from django.utils.text import slugify
 
 from apps.blog.constants import DEFAULT_SLUG
 from apps.blog.models import Post
+
+
 def make_unique_slug(title:str,used_slugs:set[str])->str:
     """Make a slug from the title"""
     base_slug:str=slugify(title) or DEFAULT_SLUG

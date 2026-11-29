@@ -1,7 +1,10 @@
 from typing import Any
-from rest_framework.permissions import SAFE_METHODS,BasePermission
+
+from rest_framework.permissions import SAFE_METHODS, BasePermission
 from rest_framework.request import Request as DRFRequest
+
 from apps.blog.models import Post
+
 
 class IsPostAuthorOrStaffForDelete(BasePermission):
     """Read-everyone/change-only the author/delete-the author or a staff user"""

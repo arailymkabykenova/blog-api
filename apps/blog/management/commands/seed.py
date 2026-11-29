@@ -9,8 +9,8 @@ from django.utils.text import slugify
 from faker import Faker
 
 from apps.auths.models import User
-from apps.blog.utils import make_unique_slug
 from apps.blog.models import Category, Comment, Post, StatusType, Tag
+from apps.blog.utils import make_unique_slug
 
 
 class Command(BaseCommand):
