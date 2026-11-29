@@ -1,5 +1,6 @@
-from decouple import config
 from datetime import timedelta
+
+from decouple import config
 
 SECRET_KEY = config("BLOG_SECRET_KEY", cast=str)
 ENV_ID = config("BLOG_ENV_ID", cast=str)
@@ -13,7 +14,7 @@ REST_FRAMEWORK={
         "rest_framework.permissions.IsAuthenticated",
     ),
     "DEFAULT_AUTHENTICATION_CLASSES":(
-        "rest_framework_simplejwt.authentication.JWTAuthentication"
+        "rest_framework_simplejwt.authentication.JWTAuthentication",
     ),
 }
 
@@ -45,4 +46,4 @@ CACHES={
 CELERY_BROKER_URL=REDIS_URL
 CELERY_ACCEPT_CONTENT=("json",)
 CELERY_TASK_SERIALIZER="json"
-     
+

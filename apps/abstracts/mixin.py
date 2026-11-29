@@ -2,6 +2,7 @@ from typing import Any
 
 from django.core.cache import cache
 from django.db.models import QuerySet
+
 # DRF
 from rest_framework.pagination import BasePagination
 from rest_framework.request import Request as DRFRequest
@@ -9,7 +10,8 @@ from rest_framework.response import Response as DRFResponse
 from rest_framework.serializers import Serializer
 from rest_framework.status import HTTP_200_OK
 
-class DRFResponsseMixin:
+
+class DRFResponseMixin:
     """"Mixin to get DRF response"""
     def get_drf_response(
             self,

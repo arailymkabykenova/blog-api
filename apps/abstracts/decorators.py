@@ -1,13 +1,12 @@
 from collections.abc import Callable
 from functools import wraps
-from typing import Any,TypeVar
+from typing import Any, TypeVar
 
-from django.db.models import Manager,Model,QuerySet
-
-from rest_framework.serializers import Serializer
-from rest_framework.response import Response as DRFResponse
+from django.db.models import Manager, Model, QuerySet
 from rest_framework.request import Request as DRFRequest
-from rest_framework.status import HTTP_400_BAD_REQUEST,HTTP_404_NOT_FOUND
+from rest_framework.response import Response as DRFResponse
+from rest_framework.serializers import Serializer
+from rest_framework.status import HTTP_400_BAD_REQUEST, HTTP_404_NOT_FOUND
 
 T=TypeVar("T",bound=Model)
 QuerysetSource=QuerySet[T]| Manager[T]| Callable[[Any,DRFRequest],QuerySet[T]]
