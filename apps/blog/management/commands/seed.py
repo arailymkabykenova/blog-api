@@ -9,6 +9,7 @@ from django.utils.text import slugify
 from faker import Faker
 
 from apps.auths.models import User
+from apps.blog.utils import make_unique_slug
 from apps.blog.models import Category, Comment, Post, StatusType, Tag
 
 
@@ -136,13 +137,7 @@ class Command(BaseCommand):
         for _ in range(number):
             author = self.randomizer.choice(users)
             title = self.faker.sentence()
-            slug = slugify(title)
-            if slug in used_slugs:
-                base_slug = slug
-                counter = 2
-                while slug in used_slugs:
-                    slug = f"{base_slug}-{counter}"
-                    counter += 1
+            slug = make_unique_slug(title=title,used_slugs=used_slugs)
             used_slugs.add(slug)
             body = "\n\n".join(self.faker.paragraphs(nb=self.PARAGRAPH_LENGTH))
             random_status = self.randomizer.random()
