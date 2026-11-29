@@ -70,7 +70,7 @@ class PostListSerializer(PostBaseSerializer):
             "id",
             "title",
             "slug",
-            "autor",
+            "author",
             "category",
             "tags",
             "comments_count",
