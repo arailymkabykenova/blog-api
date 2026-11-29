@@ -18,6 +18,7 @@ from apps.blog.constants import (
     CATEGORIES_CACHE_KEY,
     TAGS_CACHE_KEY,
 )
+from apps.blog.tasks import send_new_comment_email
 from apps.blog.models import Category, Comment, Post, StatusType, Tag
 from apps.blog.pagination import PostPagination
 from apps.blog.permissions import IsPostAuthorOrStaffForDelete
@@ -168,6 +169,8 @@ class PostViewSet(DRFResponseMixin,ViewSet):
         post:Post=kwargs["post"]
         serializer:CommentCreateSerializer=kwargs["serializer"]
         new_comment:Comment=serializer.save(post=post,author=request.user)
+        if post.author_id!=request.user.id:
+            send_new_comment_email.delay(new_comment.id)
 
         return self.get_drf_response(
             request=request,
