@@ -1,6 +1,7 @@
 from typing import Any
 
 from django.db.models import Count, Q, QuerySet
+from rest_framework.decorators import action
 from rest_framework.permissions import AllowAny, IsAuthenticatedOrReadOnly
 from rest_framework.request import Request as DRFRequest
 from rest_framework.response import Response as DRFResponse
@@ -17,11 +18,13 @@ from apps.blog.constants import (
     CATEGORIES_CACHE_KEY,
     TAGS_CACHE_KEY,
 )
-from apps.blog.models import Category, Post, StatusType, Tag
+from apps.blog.models import Category, Comment, Post, StatusType, Tag
 from apps.blog.pagination import PostPagination
 from apps.blog.permissions import IsPostAuthorOrStaffForDelete
 from apps.blog.serializer import (
     CategorySerializer,
+    CommentCreateSerializer,
+    CommentSerializer,
     PostDetailSerializer,
     PostListSerializer,
     PostWriteSerializer,
@@ -61,7 +64,7 @@ class TagViewSet(CachedListMixin,ViewSet):
 class PostViewSet(DRFResponseMixin,ViewSet):
     """Posts and their comments"""
     permission_classes=(IsAuthenticatedOrReadOnly,IsPostAuthorOrStaffForDelete)
-
+    published_posts=Post.objects.filter(status=StatusType.PUBLISHED)
     def get_posts_with_relations(self)->QuerySet[Post]:
         """Posts with author,category,tags and comments"""
         return(
@@ -140,3 +143,35 @@ class PostViewSet(DRFResponseMixin,ViewSet):
         self.check_object_permissions(request,post)
         post.delete()
         return DRFResponse(status=HTTP_204_NO_CONTENT)
+    @action(
+        methods=("GET","POST"),
+        detail=True,
+        url_path="comments",
+        url_name="comments"
+    )
+    @find_queryset_object_by_query_pk(queryset=published_posts,entity_name="Post")
+    def comments(self,request:DRFRequest,*args:Any,**kwargs:Any)->DRFResponse:
+        """Get-comments of published posts and POST-add comment"""
+        post:Post=kwargs["object"]
+        if request.method=="POST":
+            return self._create_comment(request,post=post)
+
+        return self.get_drf_response(
+            request=request,
+            data=post.comments.select_related("author").order_by("created_at","id"),
+            serializer_class=CommentSerializer,
+            many=True,
+        )
+    @validate_serializer_data(serializer_class=CommentCreateSerializer)
+    def _create_comment(self,request:DRFRequest,*args:Any,**kwargs:Any)->DRFResponse:
+        """Save the comment"""
+        post:Post=kwargs["post"]
+        serializer:CommentCreateSerializer=kwargs["serializer"]
+        new_comment:Comment=serializer.save(post=post,author=request.user)
+
+        return self.get_drf_response(
+            request=request,
+            data=new_comment,
+            serializer_class=CommentSerializer,
+            status_code=HTTP_201_CREATED
+        )
