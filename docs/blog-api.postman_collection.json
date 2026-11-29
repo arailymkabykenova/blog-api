@@ -1,0 +1,3638 @@
+{
+  "info": {
+    "_postman_id": "4144cd30-7ae8-4afa-996c-1ff011ede647",
+    "name": "blog-api-django",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "43693811",
+    "_collection_link": "https://go.postman.co/collection/43693811-4144cd30-7ae8-4afa-996c-1ff011ede647?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\":\"nura@example.com\",\n    \"first_name\":\"Nuray\",\n    \"last_name\":\"Amanova\",\n    \"password\":\"12345nur1\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/auths/v1/users/register",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "auths",
+                "v1",
+                "users",
+                "register"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Register",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\":\"Elena5@Example.com\",\n    \"first_name\":\"Arai\",\n    \"last_name\":\"Kabyknova\",\n    \"password\":\"12345Arai\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/auths/v1/users/register",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "auths",
+                    "v1",
+                    "users",
+                    "register"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 15:31:34 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "POST, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "83"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 639,\n    \"email\": \"elena5@example.com\",\n    \"first_name\": \"Arai\",\n    \"last_name\": \"Kabyknova\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Login",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\":\"arai@example.com\",\n    \"password\":\"Blue-Sky-2026!\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/auths/v1/users/login",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "auths",
+                "v1",
+                "users",
+                "login"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Login",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"email\":\"arai@example.com\",\n    \"password\":\"Blue-Sky-2026!\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/auths/v1/users/login",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "auths",
+                    "v1",
+                    "users",
+                    "login"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:35:00 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "X-Access-Token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1OTg1NDAwLCJpYXQiOjE3OTU5ODQ1MDAsImp0aSI6ImQxMjhkN2E3NzJmYzRlMzJiYjdiMDBjZWIyNmEyOWM2IiwidXNlcl9pZCI6IjQyMSJ9.TWjkKe0fp2jyN9v8bZggzGOpZVkSXgXOewY_qVaFh8g"
+                },
+                {
+                  "key": "X-Refresh-Token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjA3MDkwMCwiaWF0IjoxNzk1OTg0NTAwLCJqdGkiOiIzMjk5ZjQ1ZGZmMjk0MThiODIxYTY4MDdkNmU1NWQ0NCIsInVzZXJfaWQiOiI0MjEifQ.BbuqVA4InqjtsdG1Vf3DakQU1yfFzmeBDo9uqJPVy1k"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "POST, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "78"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 421,\n    \"email\": \"arai@example.com\",\n    \"first_name\": \"Arai\",\n    \"last_name\": \"Kabykenova\"\n}"
+            }
+          ],
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const access = pm.response.headers.get(\"X-Access-Token\");",
+                  "if (access) { pm.collectionVariables.set(\"accessToken\", access); }"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Me",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/auths/v1/users/me",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "auths",
+                "v1",
+                "users",
+                "me"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Me",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/auths/v1/users/me",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "auths",
+                    "v1",
+                    "users",
+                    "me"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:38:09 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "78"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 421,\n    \"email\": \"arai@example.com\",\n    \"first_name\": \"Arai\",\n    \"last_name\": \"Kabykenova\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Me: update",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"first_name\":\"Arai\",\n    \"last_name\":\"Kabykenova\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/auths/v1/users/me",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "auths",
+                "v1",
+                "users",
+                "me"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Refresh",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"refresh\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjA1MjkyMiwiaWF0IjoxNzk1OTY2NTIyLCJqdGkiOiJiOTJkOGM0YjIwNGY0YzVkOGRkYmE0N2JiZDAzOTg3YSIsInVzZXJfaWQiOiI2MzgifQ.qOyl2U_Y3MHc87d3Kne2tBsSi716N1W2SATWTSvSKvA\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/auths/v1/token/refresh",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "auths",
+                "v1",
+                "token",
+                "refresh"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Refresh",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"refresh\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjA1MjkyMiwiaWF0IjoxNzk1OTY2NTIyLCJqdGkiOiJiOTJkOGM0YjIwNGY0YzVkOGRkYmE0N2JiZDAzOTg3YSIsInVzZXJfaWQiOiI2MzgifQ.qOyl2U_Y3MHc87d3Kne2tBsSi716N1W2SATWTSvSKvA\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/auths/v1/token/refresh",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "auths",
+                    "v1",
+                    "token",
+                    "refresh"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:39:37 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "X-Access-Token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1OTg1Njc3LCJpYXQiOjE3OTU5ODQ3NzcsImp0aSI6ImVlN2VhNGE2Yjk4MzQwMmY5NWVhYmM0ODcyZTBiNzdlIiwidXNlcl9pZCI6IjYzOCJ9.u1rTXdlHHDBTwbS0xD_ZXmSb4iEvcwJcLZeIZq1kbEo"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "POST, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "2"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blog",
+      "item": [
+        {
+          "name": "Categories",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "\teyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1OTcwNzM0LCJpYXQiOjE3OTU5Njk4MzQsImp0aSI6IjM5ZTA0ZTM0ZDJiMTRhNmVhZDVkNzBkZThjZGIxMDUwIiwidXNlcl9pZCI6IjYzMyJ9.GOdyTjHYIfvFv7TsuzPBK2DmHiYMFTOCYJ6iCXMKlbw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/blog/v1/categories",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "blog",
+                "v1",
+                "categories"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Categories",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/categories",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "categories"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 16:32:30 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "379"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 114,\n        \"name\": \"Career\",\n        \"slug\": \"career\"\n    },\n    {\n        \"id\": 110,\n        \"name\": \"Databases\",\n        \"slug\": \"databases\"\n    },\n    {\n        \"id\": 109,\n        \"name\": \"DevOps\",\n        \"slug\": \"devops\"\n    },\n    {\n        \"id\": 108,\n        \"name\": \"Django\",\n        \"slug\": \"django\"\n    },\n    {\n        \"id\": 111,\n        \"name\": \"Frontend\",\n        \"slug\": \"frontend\"\n    },\n    {\n        \"id\": 112,\n        \"name\": \"Machine Learning\",\n        \"slug\": \"machine-learning\"\n    },\n    {\n        \"id\": 107,\n        \"name\": \"Python\",\n        \"slug\": \"python\"\n    },\n    {\n        \"id\": 113,\n        \"name\": \"Security\",\n        \"slug\": \"security\"\n    }\n]"
+            }
+          ]
+        },
+        {
+          "name": "Tags",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "\teyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1OTcwNzM0LCJpYXQiOjE3OTU5Njk4MzQsImp0aSI6IjM5ZTA0ZTM0ZDJiMTRhNmVhZDVkNzBkZThjZGIxMDUwIiwidXNlcl9pZCI6IjYzMyJ9.GOdyTjHYIfvFv7TsuzPBK2DmHiYMFTOCYJ6iCXMKlbw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/blog/v1/tags",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "blog",
+                "v1",
+                "tags"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Tags",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/tags",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "tags"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 16:35:45 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "379"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 114,\n        \"name\": \"Career\",\n        \"slug\": \"career\"\n    },\n    {\n        \"id\": 110,\n        \"name\": \"Databases\",\n        \"slug\": \"databases\"\n    },\n    {\n        \"id\": 109,\n        \"name\": \"DevOps\",\n        \"slug\": \"devops\"\n    },\n    {\n        \"id\": 108,\n        \"name\": \"Django\",\n        \"slug\": \"django\"\n    },\n    {\n        \"id\": 111,\n        \"name\": \"Frontend\",\n        \"slug\": \"frontend\"\n    },\n    {\n        \"id\": 112,\n        \"name\": \"Machine Learning\",\n        \"slug\": \"machine-learning\"\n    },\n    {\n        \"id\": 107,\n        \"name\": \"Python\",\n        \"slug\": \"python\"\n    },\n    {\n        \"id\": 113,\n        \"name\": \"Security\",\n        \"slug\": \"security\"\n    }\n]"
+            }
+          ]
+        },
+        {
+          "name": "Posts",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/blog/v1/posts",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "blog",
+                "v1",
+                "posts"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Posts",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 17:20:25 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "4221"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"count\": 68,\n    \"next\": \"http://127.0.0.1:8000/api/blog/v1/posts?page=2\",\n    \"previous\": null,\n    \"results\": [\n        {\n            \"id\": 2374,\n            \"title\": \"Impact fact feel father need.\",\n            \"slug\": \"impact-fact-feel-father-need\",\n            \"author\": {\n                \"id\": 628,\n                \"first_name\": \"Patricia\",\n                \"last_name\": \"Rogers\"\n            },\n            \"category\": {\n                \"id\": 110,\n                \"name\": \"Databases\",\n                \"slug\": \"databases\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 225,\n                    \"name\": \"Redis\",\n                    \"slug\": \"redis\"\n                },\n                {\n                    \"id\": 238,\n                    \"name\": \"TypeScript\",\n                    \"slug\": \"typescript\"\n                }\n            ],\n            \"comments_count\": 8,\n            \"created_at\": \"2026-11-11T16:59:56.454924+05:00\"\n        },\n        {\n            \"id\": 2382,\n            \"title\": \"Degree continue yet eat cell.\",\n            \"slug\": \"degree-continue-yet-eat-cell\",\n            \"author\": {\n                \"id\": 620,\n                \"first_name\": \"James\",\n                \"last_name\": \"Guerra\"\n            },\n            \"category\": {\n                \"id\": 114,\n                \"name\": \"Career\",\n                \"slug\": \"career\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 222,\n                    \"name\": \"Docker\",\n                    \"slug\": \"docker\"\n                },\n                {\n                    \"id\": 237,\n                    \"name\": \"React\",\n                    \"slug\": \"react\"\n                },\n                {\n                    \"id\": 241,\n                    \"name\": \"Best Practices\",\n                    \"slug\": \"best-practices\"\n                }\n            ],\n            \"comments_count\": 10,\n            \"created_at\": \"2026-11-09T00:02:01.454924+05:00\"\n        },\n        {\n            \"id\": 2335,\n            \"title\": \"Expect debate expert conference.\",\n            \"slug\": \"expect-debate-expert-conference\",\n            \"author\": {\n                \"id\": 628,\n                \"first_name\": \"Patricia\",\n                \"last_name\": \"Rogers\"\n            },\n            \"category\": {\n                \"id\": 114,\n                \"name\": \"Career\",\n                \"slug\": \"career\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 222,\n                    \"name\": \"Docker\",\n                    \"slug\": \"docker\"\n                },\n                {\n                    \"id\": 225,\n                    \"name\": \"Redis\",\n                    \"slug\": \"redis\"\n                },\n                {\n                    \"id\": 234,\n                    \"name\": \"CI/CD\",\n                    \"slug\": \"cicd\"\n                }\n            ],\n            \"comments_count\": 6,\n            \"created_at\": \"2026-11-08T06:37:47.454924+05:00\"\n        },\n        {\n            \"id\": 2357,\n            \"title\": \"Article conference weight reason serious.\",\n            \"slug\": \"article-conference-weight-reason-serious\",\n            \"author\": {\n                \"id\": 618,\n                \"first_name\": \"Richard\",\n                \"last_name\": \"Perez\"\n            },\n            \"category\": {\n                \"id\": 113,\n                \"name\": \"Security\",\n                \"slug\": \"security\"\n            },\n            \"tags\": [],\n            \"comments_count\": 9,\n            \"created_at\": \"2026-10-26T02:17:36.454924+05:00\"\n        },\n        {\n            \"id\": 2310,\n            \"title\": \"East identify support compare drive traditional idea do.\",\n            \"slug\": \"east-identify-support-compare-drive-traditional-idea-do\",\n            \"author\": {\n                \"id\": 616,\n                \"first_name\": \"Dustin\",\n                \"last_name\": \"Hayes\"\n            },\n            \"category\": {\n                \"id\": 107,\n                \"name\": \"Python\",\n                \"slug\": \"python\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 222,\n                    \"name\": \"Docker\",\n                    \"slug\": \"docker\"\n                },\n                {\n                    \"id\": 223,\n                    \"name\": \"Kubernetes\",\n                    \"slug\": \"kubernetes\"\n                },\n                {\n                    \"id\": 225,\n                    \"name\": \"Redis\",\n                    \"slug\": \"redis\"\n                },\n                {\n                    \"id\": 228,\n                    \"name\": \"Testing\",\n                    \"slug\": \"testing\"\n                }\n            ],\n            \"comments_count\": 6,\n            \"created_at\": \"2026-10-23T20:37:32.454924+05:00\"\n        },\n        {\n            \"id\": 2324,\n            \"title\": \"Job decade single political artist.\",\n            \"slug\": \"job-decade-single-political-artist\",\n            \"author\": {\n                \"id\": 627,\n                \"first_name\": \"Julie\",\n                \"last_name\": \"White\"\n            },\n            \"category\": {\n                \"id\": 114,\n                \"name\": \"Career\",\n                \"slug\": \"career\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 234,\n                    \"name\": \"CI/CD\",\n                    \"slug\": \"cicd\"\n                },\n                {\n                    \"id\": 237,\n                    \"name\": \"React\",\n                    \"slug\": \"react\"\n                },\n                {\n                    \"id\": 240,\n                    \"name\": \"Debugging\",\n                    \"slug\": \"debugging\"\n                }\n            ],\n            \"comments_count\": 3,\n            \"created_at\": \"2026-10-22T20:18:30.454924+05:00\"\n        },\n        {\n            \"id\": 2384,\n            \"title\": \"Position customer term area nothing.\",\n            \"slug\": \"position-customer-term-area-nothing\",\n            \"author\": {\n                \"id\": 621,\n                \"first_name\": \"Amy\",\n                \"last_name\": \"Braun\"\n            },\n            \"category\": null,\n            \"tags\": [\n                {\n                    \"id\": 223,\n                    \"name\": \"Kubernetes\",\n                    \"slug\": \"kubernetes\"\n                }\n            ],\n            \"comments_count\": 9,\n            \"created_at\": \"2026-10-22T10:46:51.454924+05:00\"\n        },\n        {\n            \"id\": 2344,\n            \"title\": \"Fish your best could.\",\n            \"slug\": \"fish-your-best-could\",\n            \"author\": {\n                \"id\": 620,\n                \"first_name\": \"James\",\n                \"last_name\": \"Guerra\"\n            },\n            \"category\": {\n                \"id\": 108,\n                \"name\": \"Django\",\n                \"slug\": \"django\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 222,\n                    \"name\": \"Docker\",\n                    \"slug\": \"docker\"\n                },\n                {\n                    \"id\": 228,\n                    \"name\": \"Testing\",\n                    \"slug\": \"testing\"\n                },\n                {\n                    \"id\": 234,\n                    \"name\": \"CI/CD\",\n                    \"slug\": \"cicd\"\n                },\n                {\n                    \"id\": 240,\n                    \"name\": \"Debugging\",\n                    \"slug\": \"debugging\"\n                },\n                {\n                    \"id\": 241,\n                    \"name\": \"Best Practices\",\n                    \"slug\": \"best-practices\"\n                }\n            ],\n            \"comments_count\": 7,\n            \"created_at\": \"2026-10-17T08:02:58.454924+05:00\"\n        },\n        {\n            \"id\": 2331,\n            \"title\": \"Group we medical particularly about nice worry side.\",\n            \"slug\": \"group-we-medical-particularly-about-nice-worry-side\",\n            \"author\": {\n                \"id\": 625,\n                \"first_name\": \"Brian\",\n                \"last_name\": \"Hawkins\"\n            },\n            \"category\": {\n                \"id\": 112,\n                \"name\": \"Machine Learning\",\n                \"slug\": \"machine-learning\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 236,\n                    \"name\": \"Pandas\",\n                    \"slug\": \"pandas\"\n                }\n            ],\n            \"comments_count\": 5,\n            \"created_at\": \"2026-10-16T16:40:39.454924+05:00\"\n        },\n        {\n            \"id\": 2305,\n            \"title\": \"Stuff top school sport put.\",\n            \"slug\": \"stuff-top-school-sport-put\",\n            \"author\": {\n                \"id\": 624,\n                \"first_name\": \"Scott\",\n                \"last_name\": \"Miller\"\n            },\n            \"category\": null,\n            \"tags\": [\n                {\n                    \"id\": 222,\n                    \"name\": \"Docker\",\n                    \"slug\": \"docker\"\n                },\n                {\n                    \"id\": 226,\n                    \"name\": \"Git\",\n                    \"slug\": \"git\"\n                },\n                {\n                    \"id\": 228,\n                    \"name\": \"Testing\",\n                    \"slug\": \"testing\"\n                },\n                {\n                    \"id\": 230,\n                    \"name\": \"Async\",\n                    \"slug\": \"async\"\n                },\n                {\n                    \"id\": 231,\n                    \"name\": \"Celery\",\n                    \"slug\": \"celery\"\n                }\n            ],\n            \"comments_count\": 11,\n            \"created_at\": \"2026-10-12T15:05:50.454924+05:00\"\n        }\n    ]\n}"
+            },
+            {
+              "name": "Posts",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts?page=2",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts"
+                  ],
+                  "query": [
+                    {
+                      "key": "page",
+                      "value": "2"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 17:25:55 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "4425"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"count\": 68,\n    \"next\": \"http://127.0.0.1:8000/api/blog/v1/posts?page=3\",\n    \"previous\": \"http://127.0.0.1:8000/api/blog/v1/posts\",\n    \"results\": [\n        {\n            \"id\": 2329,\n            \"title\": \"Nature total among only edge beyond seek.\",\n            \"slug\": \"nature-total-among-only-edge-beyond-seek\",\n            \"author\": {\n                \"id\": 626,\n                \"first_name\": \"Jonathan\",\n                \"last_name\": \"Stafford\"\n            },\n            \"category\": {\n                \"id\": 111,\n                \"name\": \"Frontend\",\n                \"slug\": \"frontend\"\n            },\n            \"tags\": [],\n            \"comments_count\": 6,\n            \"created_at\": \"2026-10-08T01:40:22.454924+05:00\"\n        },\n        {\n            \"id\": 2389,\n            \"title\": \"Coach pull image stay option.\",\n            \"slug\": \"coach-pull-image-stay-option\",\n            \"author\": {\n                \"id\": 625,\n                \"first_name\": \"Brian\",\n                \"last_name\": \"Hawkins\"\n            },\n            \"category\": null,\n            \"tags\": [\n                {\n                    \"id\": 228,\n                    \"name\": \"Testing\",\n                    \"slug\": \"testing\"\n                },\n                {\n                    \"id\": 232,\n                    \"name\": \"ORM\",\n                    \"slug\": \"orm\"\n                },\n                {\n                    \"id\": 235,\n                    \"name\": \"AWS\",\n                    \"slug\": \"aws\"\n                },\n                {\n                    \"id\": 236,\n                    \"name\": \"Pandas\",\n                    \"slug\": \"pandas\"\n                },\n                {\n                    \"id\": 241,\n                    \"name\": \"Best Practices\",\n                    \"slug\": \"best-practices\"\n                }\n            ],\n            \"comments_count\": 9,\n            \"created_at\": \"2026-09-25T15:03:29.454924+05:00\"\n        },\n        {\n            \"id\": 2398,\n            \"title\": \"Thus fight lead both ever again three.\",\n            \"slug\": \"thus-fight-lead-both-ever-again-three\",\n            \"author\": {\n                \"id\": 630,\n                \"first_name\": \"Ashley\",\n                \"last_name\": \"Vasquez\"\n            },\n            \"category\": {\n                \"id\": 113,\n                \"name\": \"Security\",\n                \"slug\": \"security\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 235,\n                    \"name\": \"AWS\",\n                    \"slug\": \"aws\"\n                },\n                {\n                    \"id\": 239,\n                    \"name\": \"Authentication\",\n                    \"slug\": \"authentication\"\n                }\n            ],\n            \"comments_count\": 4,\n            \"created_at\": \"2026-09-14T21:31:27.454924+05:00\"\n        },\n        {\n            \"id\": 2327,\n            \"title\": \"Owner decision president gun today safe.\",\n            \"slug\": \"owner-decision-president-gun-today-safe\",\n            \"author\": {\n                \"id\": 421,\n                \"first_name\": \"Arai\",\n                \"last_name\": \"Kabykenova\"\n            },\n            \"category\": null,\n            \"tags\": [\n                {\n                    \"id\": 240,\n                    \"name\": \"Debugging\",\n                    \"slug\": \"debugging\"\n                }\n            ],\n            \"comments_count\": 5,\n            \"created_at\": \"2026-09-08T23:25:20.454924+05:00\"\n        },\n        {\n            \"id\": 2336,\n            \"title\": \"Control figure drug grow.\",\n            \"slug\": \"control-figure-drug-grow\",\n            \"author\": {\n                \"id\": 1,\n                \"first_name\": \"Arailym\",\n                \"last_name\": \"Kabykenova\"\n            },\n            \"category\": null,\n            \"tags\": [\n                {\n                    \"id\": 223,\n                    \"name\": \"Kubernetes\",\n                    \"slug\": \"kubernetes\"\n                },\n                {\n                    \"id\": 229,\n                    \"name\": \"REST API\",\n                    \"slug\": \"rest-api\"\n                },\n                {\n                    \"id\": 231,\n                    \"name\": \"Celery\",\n                    \"slug\": \"celery\"\n                },\n                {\n                    \"id\": 235,\n                    \"name\": \"AWS\",\n                    \"slug\": \"aws\"\n                }\n            ],\n            \"comments_count\": 5,\n            \"created_at\": \"2026-09-04T04:34:36.454924+05:00\"\n        },\n        {\n            \"id\": 2326,\n            \"title\": \"Lose high prevent until.\",\n            \"slug\": \"lose-high-prevent-until\",\n            \"author\": {\n                \"id\": 625,\n                \"first_name\": \"Brian\",\n                \"last_name\": \"Hawkins\"\n            },\n            \"category\": {\n                \"id\": 109,\n                \"name\": \"DevOps\",\n                \"slug\": \"devops\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 223,\n                    \"name\": \"Kubernetes\",\n                    \"slug\": \"kubernetes\"\n                },\n                {\n                    \"id\": 225,\n                    \"name\": \"Redis\",\n                    \"slug\": \"redis\"\n                },\n                {\n                    \"id\": 231,\n                    \"name\": \"Celery\",\n                    \"slug\": \"celery\"\n                },\n                {\n                    \"id\": 236,\n                    \"name\": \"Pandas\",\n                    \"slug\": \"pandas\"\n                },\n                {\n                    \"id\": 238,\n                    \"name\": \"TypeScript\",\n                    \"slug\": \"typescript\"\n                }\n            ],\n            \"comments_count\": 11,\n            \"created_at\": \"2026-08-18T01:44:42.454924+05:00\"\n        },\n        {\n            \"id\": 2350,\n            \"title\": \"Computer heavy wide wonder involve kitchen look foreign.\",\n            \"slug\": \"computer-heavy-wide-wonder-involve-kitchen-look-foreign\",\n            \"author\": {\n                \"id\": 631,\n                \"first_name\": \"Erin\",\n                \"last_name\": \"Weiss\"\n            },\n            \"category\": {\n                \"id\": 112,\n                \"name\": \"Machine Learning\",\n                \"slug\": \"machine-learning\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 236,\n                    \"name\": \"Pandas\",\n                    \"slug\": \"pandas\"\n                },\n                {\n                    \"id\": 241,\n                    \"name\": \"Best Practices\",\n                    \"slug\": \"best-practices\"\n                }\n            ],\n            \"comments_count\": 10,\n            \"created_at\": \"2026-08-10T08:29:59.454924+05:00\"\n        },\n        {\n            \"id\": 2321,\n            \"title\": \"International and really suggest.\",\n            \"slug\": \"international-and-really-suggest\",\n            \"author\": {\n                \"id\": 625,\n                \"first_name\": \"Brian\",\n                \"last_name\": \"Hawkins\"\n            },\n            \"category\": {\n                \"id\": 111,\n                \"name\": \"Frontend\",\n                \"slug\": \"frontend\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 223,\n                    \"name\": \"Kubernetes\",\n                    \"slug\": \"kubernetes\"\n                },\n                {\n                    \"id\": 224,\n                    \"name\": \"PostgreSQL\",\n                    \"slug\": \"postgresql\"\n                },\n                {\n                    \"id\": 234,\n                    \"name\": \"CI/CD\",\n                    \"slug\": \"cicd\"\n                },\n                {\n                    \"id\": 241,\n                    \"name\": \"Best Practices\",\n                    \"slug\": \"best-practices\"\n                }\n            ],\n            \"comments_count\": 7,\n            \"created_at\": \"2026-08-07T11:43:31.454924+05:00\"\n        },\n        {\n            \"id\": 2338,\n            \"title\": \"Recognize nor too rule building anything.\",\n            \"slug\": \"recognize-nor-too-rule-building-anything\",\n            \"author\": {\n                \"id\": 615,\n                \"first_name\": \"Courtney\",\n                \"last_name\": \"Massey\"\n            },\n            \"category\": {\n                \"id\": 112,\n                \"name\": \"Machine Learning\",\n                \"slug\": \"machine-learning\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 226,\n                    \"name\": \"Git\",\n                    \"slug\": \"git\"\n                },\n                {\n                    \"id\": 236,\n                    \"name\": \"Pandas\",\n                    \"slug\": \"pandas\"\n                },\n                {\n                    \"id\": 240,\n                    \"name\": \"Debugging\",\n                    \"slug\": \"debugging\"\n                },\n                {\n                    \"id\": 241,\n                    \"name\": \"Best Practices\",\n                    \"slug\": \"best-practices\"\n                }\n            ],\n            \"comments_count\": 5,\n            \"created_at\": \"2026-07-31T12:10:51.454924+05:00\"\n        },\n        {\n            \"id\": 2320,\n            \"title\": \"Whether enough mother.\",\n            \"slug\": \"whether-enough-mother\",\n            \"author\": {\n                \"id\": 620,\n                \"first_name\": \"James\",\n                \"last_name\": \"Guerra\"\n            },\n            \"category\": {\n                \"id\": 107,\n                \"name\": \"Python\",\n                \"slug\": \"python\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 230,\n                    \"name\": \"Async\",\n                    \"slug\": \"async\"\n                },\n                {\n                    \"id\": 237,\n                    \"name\": \"React\",\n                    \"slug\": \"react\"\n                },\n                {\n                    \"id\": 240,\n                    \"name\": \"Debugging\",\n                    \"slug\": \"debugging\"\n                }\n            ],\n            \"comments_count\": 8,\n            \"created_at\": \"2026-07-29T08:07:18.454924+05:00\"\n        }\n    ]\n}"
+            },
+            {
+              "name": "Posts",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts?category=career",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts"
+                  ],
+                  "query": [
+                    {
+                      "key": "category",
+                      "value": "career"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "",
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 17:27:32 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "2107"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [
+                {
+                  "expires": "Invalid Date",
+                  "domain": "",
+                  "path": ""
+                }
+              ],
+              "body": "{\n    \"count\": 5,\n    \"next\": null,\n    \"previous\": null,\n    \"results\": [\n        {\n            \"id\": 2382,\n            \"title\": \"Degree continue yet eat cell.\",\n            \"slug\": \"degree-continue-yet-eat-cell\",\n            \"author\": {\n                \"id\": 620,\n                \"first_name\": \"James\",\n                \"last_name\": \"Guerra\"\n            },\n            \"category\": {\n                \"id\": 114,\n                \"name\": \"Career\",\n                \"slug\": \"career\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 222,\n                    \"name\": \"Docker\",\n                    \"slug\": \"docker\"\n                },\n                {\n                    \"id\": 237,\n                    \"name\": \"React\",\n                    \"slug\": \"react\"\n                },\n                {\n                    \"id\": 241,\n                    \"name\": \"Best Practices\",\n                    \"slug\": \"best-practices\"\n                }\n            ],\n            \"comments_count\": 10,\n            \"created_at\": \"2026-11-09T00:02:01.454924+05:00\"\n        },\n        {\n            \"id\": 2335,\n            \"title\": \"Expect debate expert conference.\",\n            \"slug\": \"expect-debate-expert-conference\",\n            \"author\": {\n                \"id\": 628,\n                \"first_name\": \"Patricia\",\n                \"last_name\": \"Rogers\"\n            },\n            \"category\": {\n                \"id\": 114,\n                \"name\": \"Career\",\n                \"slug\": \"career\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 222,\n                    \"name\": \"Docker\",\n                    \"slug\": \"docker\"\n                },\n                {\n                    \"id\": 225,\n                    \"name\": \"Redis\",\n                    \"slug\": \"redis\"\n                },\n                {\n                    \"id\": 234,\n                    \"name\": \"CI/CD\",\n                    \"slug\": \"cicd\"\n                }\n            ],\n            \"comments_count\": 6,\n            \"created_at\": \"2026-11-08T06:37:47.454924+05:00\"\n        },\n        {\n            \"id\": 2324,\n            \"title\": \"Job decade single political artist.\",\n            \"slug\": \"job-decade-single-political-artist\",\n            \"author\": {\n                \"id\": 627,\n                \"first_name\": \"Julie\",\n                \"last_name\": \"White\"\n            },\n            \"category\": {\n                \"id\": 114,\n                \"name\": \"Career\",\n                \"slug\": \"career\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 234,\n                    \"name\": \"CI/CD\",\n                    \"slug\": \"cicd\"\n                },\n                {\n                    \"id\": 237,\n                    \"name\": \"React\",\n                    \"slug\": \"react\"\n                },\n                {\n                    \"id\": 240,\n                    \"name\": \"Debugging\",\n                    \"slug\": \"debugging\"\n                }\n            ],\n            \"comments_count\": 3,\n            \"created_at\": \"2026-10-22T20:18:30.454924+05:00\"\n        },\n        {\n            \"id\": 2339,\n            \"title\": \"City class power produce generation.\",\n            \"slug\": \"city-class-power-produce-generation\",\n            \"author\": {\n                \"id\": 628,\n                \"first_name\": \"Patricia\",\n                \"last_name\": \"Rogers\"\n            },\n            \"category\": {\n                \"id\": 114,\n                \"name\": \"Career\",\n                \"slug\": \"career\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 229,\n                    \"name\": \"REST API\",\n                    \"slug\": \"rest-api\"\n                },\n                {\n                    \"id\": 230,\n                    \"name\": \"Async\",\n                    \"slug\": \"async\"\n                },\n                {\n                    \"id\": 241,\n                    \"name\": \"Best Practices\",\n                    \"slug\": \"best-practices\"\n                }\n            ],\n            \"comments_count\": 6,\n            \"created_at\": \"2026-04-09T13:09:34.454924+05:00\"\n        },\n        {\n            \"id\": 2394,\n            \"title\": \"Majority trial across see loss its travel.\",\n            \"slug\": \"majority-trial-across-see-loss-its-travel\",\n            \"author\": {\n                \"id\": 629,\n                \"first_name\": \"Traci\",\n                \"last_name\": \"Morales\"\n            },\n            \"category\": {\n                \"id\": 114,\n                \"name\": \"Career\",\n                \"slug\": \"career\"\n            },\n            \"tags\": [\n                {\n                    \"id\": 235,\n                    \"name\": \"AWS\",\n                    \"slug\": \"aws\"\n                }\n            ],\n            \"comments_count\": 7,\n            \"created_at\": \"2025-12-25T09:01:19.454924+05:00\"\n        }\n    ]\n}"
+            },
+            {
+              "name": "Posts",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2382",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2382"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 17:39:27 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "760"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 2382,\n    \"title\": \"Degree continue yet eat cell.\",\n    \"slug\": \"degree-continue-yet-eat-cell\",\n    \"author\": {\n        \"id\": 620,\n        \"first_name\": \"James\",\n        \"last_name\": \"Guerra\"\n    },\n    \"category\": {\n        \"id\": 114,\n        \"name\": \"Career\",\n        \"slug\": \"career\"\n    },\n    \"tags\": [\n        {\n            \"id\": 222,\n            \"name\": \"Docker\",\n            \"slug\": \"docker\"\n        },\n        {\n            \"id\": 237,\n            \"name\": \"React\",\n            \"slug\": \"react\"\n        },\n        {\n            \"id\": 241,\n            \"name\": \"Best Practices\",\n            \"slug\": \"best-practices\"\n        }\n    ],\n    \"comments_count\": 10,\n    \"created_at\": \"2026-11-09T00:02:01.454924+05:00\",\n    \"body\": \"Make red hold surface we site rich. Could wall member next. Country why begin help. Attorney instead audience authority behind own.\\n\\nThought understand group after rise stop second. Military structure first sing.\\n\\nFinally treat child save. Capital present carry which size.\",\n    \"updated_at\": \"2026-11-09T00:02:01.454924+05:00\"\n}"
+            },
+            {
+              "name": "Posts",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2402",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2402"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 17:38:55 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "377"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 2402,\n    \"title\": \"Example\",\n    \"slug\": \"example\",\n    \"author\": {\n        \"id\": 421,\n        \"first_name\": \"Arai\",\n        \"last_name\": \"Kabykenova\"\n    },\n    \"category\": {\n        \"id\": 110,\n        \"name\": \"Databases\",\n        \"slug\": \"databases\"\n    },\n    \"tags\": [\n        {\n            \"id\": 239,\n            \"name\": \"Authentication\",\n            \"slug\": \"authentication\"\n        }\n    ],\n    \"comments_count\": 0,\n    \"created_at\": \"2026-11-29T22:35:59.655628+05:00\",\n    \"body\": \"Example. post\",\n    \"updated_at\": \"2026-11-29T22:35:59.655652+05:00\"\n}"
+            },
+            {
+              "name": "Post-create",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"First API post\",\n    \"body\":\"Text for the post\",\n    \"category\":111,\n    \"tags\":[235],\n    \"status\":\"draft\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 18:54:38 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "369"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 2403,\n    \"title\": \"First API post\",\n    \"slug\": \"first-api-post\",\n    \"author\": {\n        \"id\": 641,\n        \"first_name\": \"Nuray\",\n        \"last_name\": \"Amanova\"\n    },\n    \"category\": {\n        \"id\": 111,\n        \"name\": \"Frontend\",\n        \"slug\": \"frontend\"\n    },\n    \"tags\": [\n        {\n            \"id\": 235,\n            \"name\": \"AWS\",\n            \"slug\": \"aws\"\n        }\n    ],\n    \"comments_count\": 0,\n    \"created_at\": \"2026-11-29T23:54:38.842510+05:00\",\n    \"body\": \"Text for the post\",\n    \"updated_at\": \"2026-11-29T23:54:38.842523+05:00\"\n}"
+            },
+            {
+              "name": "Same post(slug counter)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"API post\",\n    \"body\":\"Text for the post\",\n    \"category\":111,\n    \"tags\":[235],\n    \"status\":\"draft\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:02:37 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "359"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 2408,\n    \"title\": \"API post\",\n    \"slug\": \"api-post-3\",\n    \"author\": {\n        \"id\": 641,\n        \"first_name\": \"Nuray\",\n        \"last_name\": \"Amanova\"\n    },\n    \"category\": {\n        \"id\": 111,\n        \"name\": \"Frontend\",\n        \"slug\": \"frontend\"\n    },\n    \"tags\": [\n        {\n            \"id\": 235,\n            \"name\": \"AWS\",\n            \"slug\": \"aws\"\n        }\n    ],\n    \"comments_count\": 0,\n    \"created_at\": \"2026-11-30T00:02:37.697620+05:00\",\n    \"body\": \"Text for the post\",\n    \"updated_at\": \"2026-11-30T00:02:37.697634+05:00\"\n}"
+            },
+            {
+              "name": "400",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"\",\n    \"body\":\"ТЕКСТ for the post\",\n    \"category\":111,\n    \"tags\":[999],\n    \"status\":\"draft\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:03:57 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "97"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"title\": [\n        \"This field may not be blank.\"\n    ],\n    \"tags\": [\n        \"Invalid pk \\\"999\\\" - object does not exist.\"\n    ]\n}"
+            },
+            {
+              "name": "PATCH(название поста)",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"3 пост про АПИ\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2408",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2408"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:06:17 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "375"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 2408,\n    \"title\": \"3 пост про АПИ\",\n    \"slug\": \"api-post-3\",\n    \"author\": {\n        \"id\": 641,\n        \"first_name\": \"Nuray\",\n        \"last_name\": \"Amanova\"\n    },\n    \"category\": {\n        \"id\": 111,\n        \"name\": \"Frontend\",\n        \"slug\": \"frontend\"\n    },\n    \"tags\": [\n        {\n            \"id\": 235,\n            \"name\": \"AWS\",\n            \"slug\": \"aws\"\n        }\n    ],\n    \"comments_count\": 0,\n    \"created_at\": \"2026-11-30T00:02:37.697620+05:00\",\n    \"body\": \"Text for the post\",\n    \"updated_at\": \"2026-11-30T00:06:17.580588+05:00\"\n}"
+            },
+            {
+              "name": "403",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"Change part2 title by foreign\"\n    }",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2374",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2374"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:28:36 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "66"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"detail\": \"Permission denied!You are not the author of this post\"\n}"
+            },
+            {
+              "name": "405",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"status\":\"published\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2411",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2411"
+                  ]
+                }
+              },
+              "status": "Method Not Allowed",
+              "code": 405,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:39:52 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "40"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"detail\": \"Method \\\"PUT\\\" not allowed.\"\n}"
+            },
+            {
+              "name": "403(delete)",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2357",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2357"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:46:22 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "66"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"detail\": \"Permission denied!You are not the author of this post\"\n}"
+            },
+            {
+              "name": "204(admin deleted)",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2357",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2357"
+                  ]
+                }
+              },
+              "status": "No Content",
+              "code": 204,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:47:06 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": null
+            },
+            {
+              "name": "404(try to find deleted)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2357",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2357"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:48:21 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "52"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"details\": [\n        \"Post with ID 2357 hasn't been found.\"\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Comments",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2382/comments",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "blog",
+                "v1",
+                "posts",
+                "2382",
+                "comments"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Get all comm by certain post",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2382/comments",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2382",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:15:10 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "2152"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "[\n    {\n        \"id\": 9744,\n        \"author\": {\n            \"id\": 618,\n            \"first_name\": \"Richard\",\n            \"last_name\": \"Perez\"\n        },\n        \"body\": \"Know pay join major arrive. Notice rest girl during party.\",\n        \"created_at\": \"2026-11-10T03:29:08.454924+05:00\"\n    },\n    {\n        \"id\": 9502,\n        \"author\": {\n            \"id\": 624,\n            \"first_name\": \"Scott\",\n            \"last_name\": \"Miller\"\n        },\n        \"body\": \"Pass leader somebody. Once light fight. Produce style firm hold either sing all.\",\n        \"created_at\": \"2026-11-10T08:18:13.454924+05:00\"\n    },\n    {\n        \"id\": 9608,\n        \"author\": {\n            \"id\": 615,\n            \"first_name\": \"Courtney\",\n            \"last_name\": \"Massey\"\n        },\n        \"body\": \"Pick movie live because road than. Chair but which.\",\n        \"created_at\": \"2026-11-10T11:05:12.454924+05:00\"\n    },\n    {\n        \"id\": 9825,\n        \"author\": {\n            \"id\": 615,\n            \"first_name\": \"Courtney\",\n            \"last_name\": \"Massey\"\n        },\n        \"body\": \"How rich time determine series shoulder base its. Star foot money control society never.\",\n        \"created_at\": \"2026-11-10T14:24:19.454924+05:00\"\n    },\n    {\n        \"id\": 9948,\n        \"author\": {\n            \"id\": 620,\n            \"first_name\": \"James\",\n            \"last_name\": \"Guerra\"\n        },\n        \"body\": \"Seat election marriage citizen social floor. Laugh explain real discussion.\",\n        \"created_at\": \"2026-11-11T18:23:59.454924+05:00\"\n    },\n    {\n        \"id\": 9988,\n        \"author\": {\n            \"id\": 624,\n            \"first_name\": \"Scott\",\n            \"last_name\": \"Miller\"\n        },\n        \"body\": \"Kitchen stop institution red owner. Defense religious them upon media happen simple. Trial with picture little.\",\n        \"created_at\": \"2026-11-12T02:47:03.454924+05:00\"\n    },\n    {\n        \"id\": 9741,\n        \"author\": {\n            \"id\": 628,\n            \"first_name\": \"Patricia\",\n            \"last_name\": \"Rogers\"\n        },\n        \"body\": \"Pull certainly hundred. Fill every blue player argue.\",\n        \"created_at\": \"2026-11-13T11:44:19.454924+05:00\"\n    },\n    {\n        \"id\": 9636,\n        \"author\": {\n            \"id\": 623,\n            \"first_name\": \"Michael\",\n            \"last_name\": \"Bullock\"\n        },\n        \"body\": \"Nearly two fund newspaper sing fill authority. Lose nice week down market life. Executive protect American participant standard thing song.\",\n        \"created_at\": \"2026-11-13T14:30:40.454924+05:00\"\n    },\n    {\n        \"id\": 9917,\n        \"author\": {\n            \"id\": 626,\n            \"first_name\": \"Jonathan\",\n            \"last_name\": \"Stafford\"\n        },\n        \"body\": \"Moment fly responsibility blue face born relationship.\",\n        \"created_at\": \"2026-11-15T16:53:50.454924+05:00\"\n    },\n    {\n        \"id\": 9891,\n        \"author\": {\n            \"id\": 623,\n            \"first_name\": \"Michael\",\n            \"last_name\": \"Bullock\"\n        },\n        \"body\": \"Family even hold sing consider good. Week nor might provide involve president. Piece seat action ago.\",\n        \"created_at\": \"2026-11-15T18:25:41.454924+05:00\"\n    }\n]"
+            },
+            {
+              "name": "201(created comm)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"body\":\"Great post\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2382/comments",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2382",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:17:48 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "143"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 10002,\n    \"author\": {\n        \"id\": 641,\n        \"first_name\": \"Nuray\",\n        \"last_name\": \"Amanova\"\n    },\n    \"body\": \"Great post\",\n    \"created_at\": \"2026-11-30T01:17:48.130248+05:00\"\n}"
+            },
+            {
+              "name": "404(comment under draft)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"body\":\"\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2403/comments",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2403",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:21:12 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "52"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"details\": [\n        \"Post with ID 2403 hasn't been found.\"\n    ]\n}"
+            },
+            {
+              "name": "(404 when get comments under draft",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"body\":\"\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2403/comments",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2403",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:21:46 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "52"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"details\": [\n        \"Post with ID 2403 hasn't been found.\"\n    ]\n}"
+            },
+            {
+              "name": "201(response comment)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"body\":\"спасибо за коммент\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2402/comments",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2402",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:26:22 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "169"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 10004,\n    \"author\": {\n        \"id\": 421,\n        \"first_name\": \"Arai\",\n        \"last_name\": \"Kabykenova\"\n    },\n    \"body\": \"спасибо за коммент\",\n    \"created_at\": \"2026-11-30T01:26:22.727665+05:00\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Post: detail",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2382",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "blog",
+                "v1",
+                "posts",
+                "2382"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Posts",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2382",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2382"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 17:39:27 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "760"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 2382,\n    \"title\": \"Degree continue yet eat cell.\",\n    \"slug\": \"degree-continue-yet-eat-cell\",\n    \"author\": {\n        \"id\": 620,\n        \"first_name\": \"James\",\n        \"last_name\": \"Guerra\"\n    },\n    \"category\": {\n        \"id\": 114,\n        \"name\": \"Career\",\n        \"slug\": \"career\"\n    },\n    \"tags\": [\n        {\n            \"id\": 222,\n            \"name\": \"Docker\",\n            \"slug\": \"docker\"\n        },\n        {\n            \"id\": 237,\n            \"name\": \"React\",\n            \"slug\": \"react\"\n        },\n        {\n            \"id\": 241,\n            \"name\": \"Best Practices\",\n            \"slug\": \"best-practices\"\n        }\n    ],\n    \"comments_count\": 10,\n    \"created_at\": \"2026-11-09T00:02:01.454924+05:00\",\n    \"body\": \"Make red hold surface we site rich. Could wall member next. Country why begin help. Attorney instead audience authority behind own.\\n\\nThought understand group after rise stop second. Military structure first sing.\\n\\nFinally treat child save. Capital present carry which size.\",\n    \"updated_at\": \"2026-11-09T00:02:01.454924+05:00\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Post: create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"title\":\"First API post\",\n    \"body\":\"Text for the post\",\n    \"category\":111,\n    \"tags\":[235],\n    \"status\":\"draft\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/blog/v1/posts",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "blog",
+                "v1",
+                "posts"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Post-create",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"First API post\",\n    \"body\":\"Text for the post\",\n    \"category\":111,\n    \"tags\":[235],\n    \"status\":\"draft\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 18:54:38 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "369"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 2403,\n    \"title\": \"First API post\",\n    \"slug\": \"first-api-post\",\n    \"author\": {\n        \"id\": 641,\n        \"first_name\": \"Nuray\",\n        \"last_name\": \"Amanova\"\n    },\n    \"category\": {\n        \"id\": 111,\n        \"name\": \"Frontend\",\n        \"slug\": \"frontend\"\n    },\n    \"tags\": [\n        {\n            \"id\": 235,\n            \"name\": \"AWS\",\n            \"slug\": \"aws\"\n        }\n    ],\n    \"comments_count\": 0,\n    \"created_at\": \"2026-11-29T23:54:38.842510+05:00\",\n    \"body\": \"Text for the post\",\n    \"updated_at\": \"2026-11-29T23:54:38.842523+05:00\"\n}"
+            },
+            {
+              "name": "Same post(slug counter)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"API post\",\n    \"body\":\"Text for the post\",\n    \"category\":111,\n    \"tags\":[235],\n    \"status\":\"draft\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:02:37 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "359"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 2408,\n    \"title\": \"API post\",\n    \"slug\": \"api-post-3\",\n    \"author\": {\n        \"id\": 641,\n        \"first_name\": \"Nuray\",\n        \"last_name\": \"Amanova\"\n    },\n    \"category\": {\n        \"id\": 111,\n        \"name\": \"Frontend\",\n        \"slug\": \"frontend\"\n    },\n    \"tags\": [\n        {\n            \"id\": 235,\n            \"name\": \"AWS\",\n            \"slug\": \"aws\"\n        }\n    ],\n    \"comments_count\": 0,\n    \"created_at\": \"2026-11-30T00:02:37.697620+05:00\",\n    \"body\": \"Text for the post\",\n    \"updated_at\": \"2026-11-30T00:02:37.697634+05:00\"\n}"
+            },
+            {
+              "name": "400",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"\",\n    \"body\":\"ТЕКСТ for the post\",\n    \"category\":111,\n    \"tags\":[999],\n    \"status\":\"draft\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:03:57 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "97"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"title\": [\n        \"This field may not be blank.\"\n    ],\n    \"tags\": [\n        \"Invalid pk \\\"999\\\" - object does not exist.\"\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Post: update",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"title\":\"3 пост про АПИ\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2408",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "blog",
+                "v1",
+                "posts",
+                "2408"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "PATCH(название поста)",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"3 пост про АПИ\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2408",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2408"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:06:17 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "375"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 2408,\n    \"title\": \"3 пост про АПИ\",\n    \"slug\": \"api-post-3\",\n    \"author\": {\n        \"id\": 641,\n        \"first_name\": \"Nuray\",\n        \"last_name\": \"Amanova\"\n    },\n    \"category\": {\n        \"id\": 111,\n        \"name\": \"Frontend\",\n        \"slug\": \"frontend\"\n    },\n    \"tags\": [\n        {\n            \"id\": 235,\n            \"name\": \"AWS\",\n            \"slug\": \"aws\"\n        }\n    ],\n    \"comments_count\": 0,\n    \"created_at\": \"2026-11-30T00:02:37.697620+05:00\",\n    \"body\": \"Text for the post\",\n    \"updated_at\": \"2026-11-30T00:06:17.580588+05:00\"\n}"
+            },
+            {
+              "name": "403",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"title\":\"Change part2 title by foreign\"\n    }",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2374",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2374"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:28:36 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "66"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"detail\": \"Permission denied!You are not the author of this post\"\n}"
+            },
+            {
+              "name": "405",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"status\":\"published\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2411",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2411"
+                  ]
+                }
+              },
+              "status": "Method Not Allowed",
+              "code": 405,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:39:52 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "40"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"detail\": \"Method \\\"PUT\\\" not allowed.\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Post: delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2357",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "blog",
+                "v1",
+                "posts",
+                "2357"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "204(admin deleted)",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2357",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2357"
+                  ]
+                }
+              },
+              "status": "No Content",
+              "code": 204,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:47:06 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "0"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": null
+            },
+            {
+              "name": "403(delete)",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2357",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2357"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:46:22 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "66"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"detail\": \"Permission denied!You are not the author of this post\"\n}"
+            },
+            {
+              "name": "404(try to find deleted)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2357",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2357"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 19:48:21 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, PATCH, DELETE, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "52"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"details\": [\n        \"Post with ID 2357 hasn't been found.\"\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Comment: create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"body\":\"Great post\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2382/comments",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "blog",
+                "v1",
+                "posts",
+                "2382",
+                "comments"
+              ]
+            },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "201(created comm)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"body\":\"Great post\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2382/comments",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2382",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:17:48 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "143"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 10002,\n    \"author\": {\n        \"id\": 641,\n        \"first_name\": \"Nuray\",\n        \"last_name\": \"Amanova\"\n    },\n    \"body\": \"Great post\",\n    \"created_at\": \"2026-11-30T01:17:48.130248+05:00\"\n}"
+            },
+            {
+              "name": "201(response comment)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"body\":\"спасибо за коммент\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2402/comments",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2402",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:26:22 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "169"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"id\": 10004,\n    \"author\": {\n        \"id\": 421,\n        \"first_name\": \"Arai\",\n        \"last_name\": \"Kabykenova\"\n    },\n    \"body\": \"спасибо за коммент\",\n    \"created_at\": \"2026-11-30T01:26:22.727665+05:00\"\n}"
+            },
+            {
+              "name": "404(comment under draft)",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"body\":\"\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://127.0.0.1:8000/api/blog/v1/posts/2403/comments",
+                  "protocol": "http",
+                  "host": [
+                    "127",
+                    "0",
+                    "0",
+                    "1"
+                  ],
+                  "port": "8000",
+                  "path": [
+                    "api",
+                    "blog",
+                    "v1",
+                    "posts",
+                    "2403",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Date",
+                  "value": "Sun, 29 Nov 2026 20:21:12 GMT"
+                },
+                {
+                  "key": "Server",
+                  "value": "WSGIServer/0.2 CPython/3.13.15"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                },
+                {
+                  "key": "Vary",
+                  "value": "Accept"
+                },
+                {
+                  "key": "Allow",
+                  "value": "GET, POST, HEAD, OPTIONS"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "DENY"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "52"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"details\": [\n        \"Post with ID 2403 hasn't been found.\"\n    ]\n}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "accessToken",
+      "value": ""
+    }
+  ]
+}
